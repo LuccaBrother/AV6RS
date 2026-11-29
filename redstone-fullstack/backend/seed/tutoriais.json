@@ -1,0 +1,1185 @@
+{
+ "niveis": [
+  {
+   "slug": "basico",
+   "nome": "Básico",
+   "ordem": 1,
+   "introducao": "Mecanismos simples que facilitam a sobrevivência no início do jogo."
+  },
+  {
+   "slug": "intermediario",
+   "nome": "Intermediário",
+   "ordem": 2,
+   "introducao": "Automação, transporte e organização para um mundo em crescimento."
+  },
+  {
+   "slug": "avancado",
+   "nome": "Avançado",
+   "ordem": 3,
+   "introducao": "Farms de alto rendimento e sistemas de grande escala. Exigem bom domínio de Redstone."
+  },
+  {
+   "slug": "entretenimento",
+   "nome": "Entretenimento",
+   "ordem": 4,
+   "introducao": "Redstone também é diversão: luzes, música, jogos e segredos!"
+  }
+ ],
+ "tutoriais": [
+  {
+   "nivel": "basico",
+   "ordem": 1,
+   "titulo": "Farm de alimentos semiautomática",
+   "dificuldade": "Fácil",
+   "edicao": "Java e Bedrock",
+   "descricao": "Uma farm de trigo, cenoura ou batata onde a água quebra tudo de uma vez e os funis recolhem a colheita. Um aldeão fazendeiro pode ser incluído para replantar.",
+   "como_funciona": "A água derruba plantas (blocos não sólidos) e empurra os itens soltos. O funil atrai itens que caem sobre ele e os coloca no baú.",
+   "materiais": [
+    [
+     "Terra arada (enxada)",
+     "~60"
+    ],
+    [
+     "Água (baldes)",
+     "2"
+    ],
+    [
+     "Funis",
+     "4"
+    ],
+    [
+     "Baús",
+     "1 a 2"
+    ],
+    [
+     "Dispensador",
+     "1"
+    ],
+    [
+     "Botão",
+     "1"
+    ],
+    [
+     "Pó de redstone",
+     "~4"
+    ],
+    [
+     "Sementes/cenouras/batatas",
+     "~60"
+    ]
+   ],
+   "passos": [
+    "Forme um retângulo de 9×9 e crie fileiras de terra arada com um canal de 1 bloco de largura entre elas, sem água ainda.",
+    "Plante tudo e aguarde amadurecer (use farinha de ossos para acelerar).",
+    "Na borda onde a água vai escoar, coloque uma linha de funis que leve até um baú.",
+    "No lado oposto, instale um dispensador com balde de água, apontado para o campo, ligado a um botão com pó de redstone.",
+    "Quando a colheita amadurecer, aperte o botão: a água escorre, quebra as plantas e carrega os itens aos funis. Recolha o balde (ou use um segundo dispensador) para parar o fluxo.",
+    "Opcional: coloque um aldeão fazendeiro e um composter; ele replanta o que sobrar."
+   ],
+   "mapa": [
+    "FFFFFFFFF",
+    "WWWWWWWWW",
+    "FFFFFFFFF",
+    "HHHHHHHHH",
+    "..C......",
+    "BR.D....."
+   ]
+  },
+  {
+   "nivel": "basico",
+   "ordem": 2,
+   "titulo": "Porta automática 2×2 com pistões",
+   "dificuldade": "Médio",
+   "edicao": "Java e Bedrock (teste a temporização na Bedrock)",
+   "descricao": "Uma porta 2×2 de pistões grudentos que abre quando você pisa na placa de pressão e fecha depois.",
+   "como_funciona": "A placa liga o fio; o pistão grudento puxa os blocos para o lado e o vão se abre. Quando você sai da placa, o sinal cai e o pistão empurra os blocos de volta.",
+   "materiais": [
+    [
+     "Pistões grudentos",
+     "4"
+    ],
+    [
+     "Blocos da porta",
+     "4"
+    ],
+    [
+     "Placas de pressão",
+     "2"
+    ],
+    [
+     "Pó de redstone",
+     "~10"
+    ],
+    [
+     "Repetidores",
+     "2"
+    ]
+   ],
+   "passos": [
+    "Faça um vão 2×2 na parede.",
+    "Cada lado da porta recebe 2 pistões grudentos voltados para dentro, com os 2 blocos de porta na frente.",
+    "Cave um tubo para o pó de redstone que alimenta os pistões, atrás da parede.",
+    "Coloque uma placa de pressão de cada lado da porta e ligue-as ao fio.",
+    "Use repetidores para dar atraso e garantir que os dois lados abram juntos.",
+    "Disfarce o fio com blocos e teste em ambos os lados."
+   ],
+   "mapa": [
+    "SXXXXS",
+    "RRRRRR",
+    "B....B",
+    ".K..K."
+   ]
+  },
+  {
+   "nivel": "basico",
+   "ordem": 3,
+   "titulo": "Iluminação automática",
+   "dificuldade": "Fácil",
+   "edicao": "Java e Bedrock",
+   "descricao": "Luzes que acendem ao anoitecer e apagam de dia, usando o sensor de luz solar invertido.",
+   "como_funciona": "O sensor emite um sinal proporcional à luz do sol. Invertido, ele fornece o sinal contrário, e a lâmpada acende com a escuridão.",
+   "materiais": [
+    [
+     "Sensor de luz solar",
+     "1"
+    ],
+    [
+     "Lâmpadas de redstone",
+     "4 a 10"
+    ],
+    [
+     "Pó de redstone",
+     "~10"
+    ],
+    [
+     "Quartzo/pedra",
+     "conforme preciso"
+    ]
+   ],
+   "passos": [
+    "Posicione o sensor de luz solar ao ar livre, sem teto sobre ele.",
+    "Clique nele com o botão direito para invertê-lo (ele passa a emitir sinal à noite).",
+    "Ligue o sensor com um fio de pó até as lâmpadas.",
+    "Distribua as lâmpadas pelo local; elas acendem e apagam sozinhas."
+   ],
+   "mapa": [
+    "..B.....",
+    "RRRRRRRR",
+    "L.L.L.L."
+   ]
+  },
+  {
+   "nivel": "basico",
+   "ordem": 4,
+   "titulo": "Sistema de coleta com funis",
+   "dificuldade": "Fácil",
+   "edicao": "Java e Bedrock",
+   "descricao": "Armazenamento automático de itens em baús: tudo o que cair na linha de funis vai direto para um baú.",
+   "como_funciona": "O funil pega itens soltos acima dele e envia ao contêiner para o qual aponta, 1 item por 4 ticks (2,5 itens/s).",
+   "materiais": [
+    [
+     "Funis",
+     "5"
+    ],
+    [
+     "Baús",
+     "2"
+    ],
+    [
+     "Blocos sólidos (guia)",
+     "~10"
+    ]
+   ],
+   "passos": [
+    "Coloque um baú e, ao lado, um funil apontando para ele (agache ao colocar).",
+    "Estenda uma linha de funis em direção ao baú; cada um aponta para o próximo.",
+    "Cerque a linha com blocos para guiar os itens.",
+    "Faça seus mobs/plantações caírem sobre os funis."
+   ],
+   "mapa": [
+    "HHHHHH",
+    ".....C"
+   ]
+  },
+  {
+   "nivel": "basico",
+   "ordem": 5,
+   "titulo": "Porta secreta simples",
+   "dificuldade": "Médio",
+   "edicao": "Java e Bedrock",
+   "descricao": "Entrada 1×2 escondida atrás de uma parede de blocos, aberta por um botão camuflado.",
+   "como_funciona": "Ao apertar o botão, os pistões grudentos puxam os blocos e abrem a passagem; o pulso curto é suficiente para recolher.",
+   "materiais": [
+    [
+     "Pistões grudentos",
+     "2"
+    ],
+    [
+     "Blocos iguais à parede",
+     "2"
+    ],
+    [
+     "Pó de redstone",
+     "~6"
+    ],
+    [
+     "Botão",
+     "1"
+    ]
+   ],
+   "passos": [
+    "Escolha a parede e cave um vão 1×2.",
+    "Coloque os pistões grudentos abaixo/acima do vão, voltados para os blocos da porta.",
+    "Passe o pó atrás da parede até um local discreto, como o fundo de uma estante.",
+    "Instale um botão em uma posição pouco óbvia.",
+    "Feche tudo com os blocos da parede."
+   ],
+   "mapa": [
+    "XXPXX",
+    "XXXXX",
+    "XXSXX",
+    "R....",
+    "B...."
+   ]
+  },
+  {
+   "nivel": "basico",
+   "ordem": 6,
+   "titulo": "Elevador de bolhas",
+   "dificuldade": "Fácil",
+   "edicao": "Java e Bedrock",
+   "descricao": "Coluna de água com areia das almas no fundo, que sobe jogadores e itens; o magma faz descer.",
+   "como_funciona": "A areia das almas cria uma coluna de bolhas que empurra criaturas e itens para cima. O magma cria uma coluna que puxa para baixo.",
+   "materiais": [
+    [
+     "Areia das almas",
+     "1"
+    ],
+    [
+     "Baldes de água",
+     "1 a 2"
+    ],
+    [
+     "Placas/Placas de sinalização",
+     "2"
+    ],
+    [
+     "Magma (para descer)",
+     "1"
+    ]
+   ],
+   "passos": [
+    "Cave um poço 1×1 com a altura desejada.",
+    "No fundo, coloque areia das almas.",
+    "Encha o poço com água de cima para baixo.",
+    "Coloque uma placa/degrau no topo para sair sem se afogar.",
+    "Para descer, use um segundo poço com magma no fundo."
+   ],
+   "mapa": [
+    ".W.",
+    ".W.",
+    ".W.",
+    ".A."
+   ]
+  },
+  {
+   "nivel": "intermediario",
+   "ordem": 1,
+   "titulo": "Farm de ferro",
+   "dificuldade": "Difícil",
+   "edicao": "Java (a Bedrock usa design diferente)",
+   "descricao": "Gera golens de ferro em grande quantidade usando aldeões, e mata cada golem para coletar o ferro.",
+   "como_funciona": "Golens de ferro surgem perto de aldeões que se sentem em perigo. O ferro cai sempre que o golem morre. Na Bedrock, a regra de spawn é diferente e o design precisa ser adaptado.",
+   "materiais": [
+    [
+     "Aldeões",
+     "3 ou mais"
+    ],
+    [
+     "Camas",
+     "3"
+    ],
+    [
+     "Bancadas/blocos de trabalho",
+     "3"
+    ],
+    [
+     "Zumbi ou pistões de empurrar",
+     "1"
+    ],
+    [
+     "Lava ou ferramenta de dano",
+     "1 a 2"
+    ],
+    [
+     "Funis",
+     "2"
+    ],
+    [
+     "Baú",
+     "1"
+    ],
+    [
+     "Blocos sólidos",
+     "~150"
+    ]
+   ],
+   "passos": [
+    "Construa uma plataforma ampla (ao menos 9×9) para o spawn e uma sala onde os aldeões ficam presos.",
+    "Dê a cada aldeão uma cama e um bloco de trabalho próprios para que sejam reconhecidos como moradores da vila.",
+    "Coloque um zumbi em uma cela com vidro para assustá-los (ou use um design sem zumbi).",
+    "Faça um canal com água levando os golens até um ponto de dano (lava) e depois a um funil.",
+    "Conecte o funil a um baú; o ferro cai no funil quando o golem morre."
+   ],
+   "mapa": [
+    "XXXXXXXXX",
+    "XEEE...GX",
+    "X.....WWX",
+    "XXXXXXHHX",
+    "......C.."
+   ]
+  },
+  {
+   "nivel": "intermediario",
+   "ordem": 2,
+   "titulo": "Sistema ferroviário",
+   "dificuldade": "Médio",
+   "edicao": "Java e Bedrock (velocidades levemente diferentes)",
+   "descricao": "Linhas de transporte com trilhos energizados, detectores e ativadores.",
+   "como_funciona": "O trilho energizado dá impulso ao carrinho; o detector emite sinal quando passa um carrinho; o ativador afeta o que está dentro dele.",
+   "materiais": [
+    [
+     "Trilhos comuns",
+     "conforme o trecho"
+    ],
+    [
+     "Trilhos energizados",
+     "1 a cada ~38 blocos"
+    ],
+    [
+     "Tochas de redstone/blocos de redstone",
+     "por trilho"
+    ],
+    [
+     "Trilho detector",
+     "2"
+    ],
+    [
+     "Trilho ativador",
+     "1"
+    ],
+    [
+     "Carrinhos de minas",
+     "1 a 2"
+    ]
+   ],
+   "passos": [
+    "Trace a rota e nivele o terreno; túneis protegem de mobs.",
+    "Posicione trilhos comuns e, a cada ~38 blocos, um trilho energizado alimentado por bloco de redstone ou tocha.",
+    "Nas estações, use um trilho energizado com botão ou alavanca para partir.",
+    "Coloque um detector para acionar portas ou sinais.",
+    "Use um trilho ativador para soltar passageiros."
+   ],
+   "mapa": [
+    "Z.Z.Z.Z.Z.Z",
+    "RR....R.....",
+    "B.......K..."
+   ]
+  },
+  {
+   "nivel": "intermediario",
+   "ordem": 3,
+   "titulo": "Armazenamento automático",
+   "dificuldade": "Médio",
+   "edicao": "Java e Bedrock",
+   "descricao": "Um classificador de um tipo de item: apenas o item escolhido segue para o baú.",
+   "como_funciona": "O comparador mede o preenchimento do funil. Quando o item correto preenche, o sinal passa e libera o fluxo para o baú; outros itens passam direto.",
+   "materiais": [
+    [
+     "Funis",
+     "5"
+    ],
+    [
+     "Comparador",
+     "1"
+    ],
+    [
+     "Tochas de redstone",
+     "1"
+    ],
+    [
+     "Baús",
+     "2"
+    ],
+    [
+     "Item de filtro",
+     "1 + itens \"preenchedores\""
+    ]
+   ],
+   "passos": [
+    "Coloque uma linha de funis ligada ao baú de destino.",
+    "No funil de filtro, coloque o item a classificar no primeiro espaço e itens preenchedores nos demais (ex.: 41 do item no slot 1 e 1 em cada outro slot, conforme o design).",
+    "Instale um comparador lendo o funil e uma tocha para travá-lo quando o item bate.",
+    "Teste com itens de teste misturados."
+   ],
+   "mapa": [
+    "HHHHH",
+    "RKRR.",
+    "..C.."
+   ]
+  },
+  {
+   "nivel": "intermediario",
+   "ordem": 4,
+   "titulo": "Farm automática de cana-de-açúcar",
+   "dificuldade": "Médio",
+   "edicao": "Java e Bedrock",
+   "descricao": "Cana que se quebra sozinha quando cresce, graças a observadores e pistões.",
+   "como_funciona": "Quando a cana cresce, o observador detecta a mudança e emite um pulso. O pistão quebra o bloco superior, deixando o inferior crescer de novo.",
+   "materiais": [
+    [
+     "Observadores",
+     "8"
+    ],
+    [
+     "Pistões",
+     "8"
+    ],
+    [
+     "Funis",
+     "10"
+    ],
+    [
+     "Baús",
+     "1"
+    ],
+    [
+     "Cana-de-açúcar",
+     "8"
+    ],
+    [
+     "Blocos sólidos/areia",
+     "~16"
+    ],
+    [
+     "Água",
+     "2 baldes"
+    ]
+   ],
+   "passos": [
+    "Plante cana em areia ou terra, ao lado de água, em fileira.",
+    "Posicione um observador olhando para cada cana, com um pistão alinhado acima.",
+    "Ligue a saída do observador ao pistão com pó de redstone, de modo que o pistão bata na altura do segundo bloco da cana.",
+    "Abaixo, coloque funis que recolhem o drop.",
+    "Ligue os funis a um baú."
+   ],
+   "mapa": [
+    "OOOOOOOO",
+    "FFFFFFFF",
+    "PPPPPPPP",
+    "HHHHHHHH",
+    ".......C"
+   ]
+  },
+  {
+   "nivel": "intermediario",
+   "ordem": 5,
+   "titulo": "Farm de bambu",
+   "dificuldade": "Médio",
+   "edicao": "Java (na Bedrock o observador pode não detectar o crescimento)",
+   "descricao": "Bambu quebrado automaticamente na altura ideal.",
+   "como_funciona": "O observador percebe o crescimento do bambu acima dele; o pistão corta o excesso. O bambu quebrado cai nos funis.",
+   "materiais": [
+    [
+     "Bambu",
+     "8 a 16"
+    ],
+    [
+     "Observadores",
+     "4"
+    ],
+    [
+     "Pistões",
+     "4"
+    ],
+    [
+     "Funis",
+     "6"
+    ],
+    [
+     "Baú",
+     "1"
+    ],
+    [
+     "Blocos sólidos",
+     "~20"
+    ]
+   ],
+   "passos": [
+    "Plante o bambu em fileira sobre terra, areia ou musgo.",
+    "Coloque os observadores olhando para cima, na altura do bloco que deve ser cortado.",
+    "Posicione pistões ao lado para empurrar e quebrar a parte superior.",
+    "Coloque funis abaixo e um baú no final."
+   ],
+   "mapa": [
+    "OOOO",
+    "FFFF",
+    "PPPP",
+    "HHHH",
+    "...C"
+   ]
+  },
+  {
+   "nivel": "intermediario",
+   "ordem": 6,
+   "titulo": "Sistema de classificação de itens",
+   "dificuldade": "Difícil",
+   "edicao": "Java e Bedrock",
+   "descricao": "Classificador multi-itens: cada tipo de item vai para seu próprio baú.",
+   "como_funciona": "A linha de funis passa os itens por módulos. Cada filtro retém apenas o seu item e deixa o resto seguir adiante.",
+   "materiais": [
+    [
+     "Funis",
+     "~16"
+    ],
+    [
+     "Comparadores",
+     "8"
+    ],
+    [
+     "Tochas",
+     "8"
+    ],
+    [
+     "Baús",
+     "8"
+    ],
+    [
+     "Pó de redstone",
+     "~30"
+    ],
+    [
+     "Itens de filtro",
+     "8 tipos"
+    ]
+   ],
+   "passos": [
+    "Faça uma entrada central (funil duplo) que alimenta uma linha de módulos.",
+    "Cada módulo é um classificador simples (veja o tutorial anterior) com um item de filtro.",
+    "Coloque um baú de overflow no final para o que não for classificado.",
+    "Etiquete os baús com placas."
+   ],
+   "mapa": [
+    "HHHHHHHH",
+    "KRKRKRKR",
+    "C.C.C.C."
+   ]
+  },
+  {
+   "nivel": "avancado",
+   "ordem": 1,
+   "titulo": "Farm de mobs",
+   "dificuldade": "Difícil",
+   "edicao": "Java e Bedrock (regras de spawn diferem)",
+   "descricao": "Sala escura de spawn que gera monstros, os conduz por canais de água até uma câmara de morte com coleta automática de drops e experiência.",
+   "como_funciona": "Mobs surgem em locais escuros dentro do raio de spawn. A água os empurra, o dano de queda os enfraquece e o drop vai aos funis. Na Bedrock, as distâncias de spawn mudam.",
+   "materiais": [
+    [
+     "Blocos sólidos",
+     "~800"
+    ],
+    [
+     "Alçapões/botões (para spawn)",
+     "~100"
+    ],
+    [
+     "Funis",
+     "~20"
+    ],
+    [
+     "Baús",
+     "4 a 6"
+    ],
+    [
+     "Baldes de água",
+     "6"
+    ],
+    [
+     "Pistões/lava",
+     "conforme câmara"
+    ]
+   ],
+   "passos": [
+    "Escolha um local longe de outras escuridões a 24 a 128 blocos do ponto AFK.",
+    "Construa plataformas de spawn com altura de 2 blocos, com água como canais de condução.",
+    "Direcione os mobs para uma queda e uma câmara onde sofrem dano.",
+    "Recolha os drops por funis e a experiência por uma ferramenta de morte.",
+    "Fique AFK na distância ideal para o spawn."
+   ],
+   "mapa": [
+    "XXXXXXXXXX",
+    "X..E.E..WX",
+    "X.WWWWWW.X",
+    "XXXXXGXXXX",
+    "....HHH...",
+    "....C....."
+   ]
+  },
+  {
+   "nivel": "avancado",
+   "ordem": 2,
+   "titulo": "Gerador de monstros otimizado (spawner)",
+   "dificuldade": "Difícil",
+   "edicao": "Java e Bedrock",
+   "descricao": "Utiliza um spawner encontrado (masmorra) para gerar mobs e processá-los com eficiência.",
+   "como_funciona": "O spawner gera mobs quando você está próximo (~16 blocos). O fluxo da água direciona todos ao mesmo ponto; os funis coletam os drops.",
+   "materiais": [
+    [
+     "Tochas (iluminação)",
+     "muitas"
+    ],
+    [
+     "Água",
+     "4 baldes"
+    ],
+    [
+     "Funis",
+     "6"
+    ],
+    [
+     "Baú",
+     "2"
+    ],
+    [
+     "Lava ou ferramenta de dano",
+     "1"
+    ],
+    [
+     "Blocos sólidos",
+     "~200"
+    ]
+   ],
+   "passos": [
+    "Encontre um spawner (masmorra, mina abandonada) e ilumine a sala para evitar mobs extras.",
+    "Cerque o spawner com o espaço de spawn (3×3 + 2 de altura).",
+    "Faça pisos com água para levar os mobs a um buraco.",
+    "Abaixo, crie a câmara de queda e dano, e o funil.",
+    "Fique perto (a ~16 blocos) para ativar o spawner."
+   ],
+   "mapa": [
+    "XXXXXXXXX",
+    "XWWEWWWXX",
+    "XXXXWXXXX",
+    "XXXXGXXXX",
+    "....HH...",
+    "....C....."
+   ]
+  },
+  {
+   "nivel": "avancado",
+   "ordem": 3,
+   "titulo": "Farm de ouro no Nether",
+   "dificuldade": "Difícil",
+   "edicao": "Java e Bedrock (taxas diferentes)",
+   "descricao": "Zombie piglins aparecem em portais do Nether feitos no Overworld e são mortos automaticamente.",
+   "como_funciona": "Portais do Nether no Overworld geram zombie piglins. Eles derrubam ouro e pepitas, e a água os leva a um ponto de dano.",
+   "materiais": [
+    [
+     "Obsidiana",
+     "~20"
+    ],
+    [
+     "Blocos sólidos",
+     "~300"
+    ],
+    [
+     "Funis",
+     "8"
+    ],
+    [
+     "Baús",
+     "3"
+    ],
+    [
+     "Água",
+     "4 baldes"
+    ],
+    [
+     "Lava/dano",
+     "1"
+    ]
+   ],
+   "passos": [
+    "Construa um portal do Nether no Overworld, no alto de uma torre ou em local amplo.",
+    "Faça um piso embaixo do portal para os zombie piglins surgirem.",
+    "Use canais de água para levá-los a uma queda e uma câmara de morte.",
+    "Colete o ouro e a experiência nos funis e baús."
+   ],
+   "mapa": [
+    "XXXXXXXXXX",
+    "X.EEE.WWXX",
+    "XXXXXXWXXX",
+    "....G.....",
+    "...HHH....",
+    "...C......"
+   ]
+  },
+  {
+   "nivel": "avancado",
+   "ordem": 4,
+   "titulo": "Farm de Enderman no End",
+   "dificuldade": "Difícil",
+   "edicao": "Java (a Bedrock tem regras de spawn diferentes)",
+   "descricao": "Endermen são atraídos por plataformas altas e coletados para obter pérolas do End e XP.",
+   "como_funciona": "Endermen surgem no End em blocos sólidos. A queda e a ferramenta os matam, e pérolas e XP vão para os funis e o jogador.",
+   "materiais": [
+    [
+     "Blocos sólidos",
+     "~500"
+    ],
+    [
+     "Água",
+     "4 baldes"
+    ],
+    [
+     "Funis",
+     "6"
+    ],
+    [
+     "Baús",
+     "2"
+    ],
+    [
+     "Abóbora esculpida",
+     "1"
+    ],
+    [
+     "Ferramenta de dano",
+     "1"
+    ]
+   ],
+   "passos": [
+    "Vá para as ilhas externas do End e construa a plataforma de spawn alta.",
+    "Use um teto baixo (2 blocos de altura) para os endermen surgirem.",
+    "Faça um buraco de queda com água em volta.",
+    "Na base, coloque uma câmara de morte com funis.",
+    "Use uma abóbora esculpida na cabeça para evitar ataques ao olhar."
+   ],
+   "mapa": [
+    "XXXXXXXX",
+    "X.E.E.WX",
+    "XXXXXXWX",
+    "....HH..",
+    "....C..."
+   ]
+  },
+  {
+   "nivel": "avancado",
+   "ordem": 5,
+   "titulo": "Sistemas avançados de transporte",
+   "dificuldade": "Difícil",
+   "edicao": "Java e Bedrock",
+   "descricao": "Elevadores de itens, rotas de gelo e canais de água para mover itens e jogadores.",
+   "como_funciona": "A coluna de bolhas empurra itens para cima. O barco no gelo azul alcança grandes velocidades. O funil conecta ao armazenamento.",
+   "materiais": [
+    [
+     "Areia das almas",
+     "8"
+    ],
+    [
+     "Água",
+     "4"
+    ],
+    [
+     "Gelo azul",
+     "conforme a rota"
+    ],
+    [
+     "Barcos",
+     "1"
+    ],
+    [
+     "Funis",
+     "6"
+    ],
+    [
+     "Blocos sólidos",
+     "~100"
+    ]
+   ],
+   "passos": [
+    "Monte o elevador de itens com colunas de bolhas: alterne água e blocos para fazê-las subir.",
+    "Use gelo azul para estradas (barco sobre gelo é o meio mais rápido).",
+    "Feche os trechos para evitar mobs.",
+    "Conecte a saída a um sistema de funis."
+   ],
+   "mapa": [
+    ".W.W.W.",
+    ".W.W.W.",
+    ".A.A.A.",
+    "HHHHHHH"
+   ]
+  },
+  {
+   "nivel": "avancado",
+   "ordem": 6,
+   "titulo": "Farm de recursos em outras dimensões",
+   "dificuldade": "Difícil",
+   "edicao": "Java e Bedrock",
+   "descricao": "Exemplos de automação: Nether (esqueletos-wither, blazes) e End (shulkers).",
+   "como_funciona": "Cada dimensão tem mobs únicos. Os princípios (spawn, condução, morte, coleta) são os mesmos, mas as regras de spawn mudam.",
+   "materiais": [
+    [
+     "Blocos sólidos",
+     "~600"
+    ],
+    [
+     "Funis",
+     "10"
+    ],
+    [
+     "Baús",
+     "4"
+    ],
+    [
+     "Água/lava",
+     "conforme o design"
+    ],
+    [
+     "Poções/armaduras",
+     "proteção"
+    ]
+   ],
+   "passos": [
+    "Escolha o recurso: crânios de wither skeleton (fortaleza), bastões de blaze (spawner) ou shulkers.",
+    "Monte um spawn controlado com iluminação.",
+    "Conduza os mobs a uma câmara de dano.",
+    "Armazene os itens em baús."
+   ],
+   "mapa": [
+    "XXXXXXXX",
+    "XE.E.E.X",
+    "XXXWWXXX",
+    "...GG...",
+    "..HHHH.."
+   ]
+  },
+  {
+   "nivel": "avancado",
+   "ordem": 7,
+   "titulo": "Armazenamento em grande escala",
+   "dificuldade": "Difícil",
+   "edicao": "Java e Bedrock",
+   "descricao": "Classificação e armazenamento de milhares de itens em módulos.",
+   "como_funciona": "Módulos repetidos filtram cada item por comparadores. Escalar é replicar o módulo. Evite lag ligando o menor número possível de funis ao mesmo tempo.",
+   "materiais": [
+    [
+     "Funis",
+     "~100"
+    ],
+    [
+     "Comparadores",
+     "~50"
+    ],
+    [
+     "Baús/barris",
+     "~100"
+    ],
+    [
+     "Shulker boxes",
+     "opcional"
+    ],
+    [
+     "Pó de redstone",
+     "~200"
+    ]
+   ],
+   "passos": [
+    "Projete um módulo reutilizável para cada tipo de item.",
+    "Replique os módulos em linha ao longo de um corredor.",
+    "Use uma entrada única com divisor.",
+    "Adicione overflow e sinalização."
+   ],
+   "mapa": [
+    "HHHHHHHHHH",
+    "KRKRKRKRKR",
+    "CCCCCCCCCC",
+    "CCCCCCCCCC"
+   ]
+  },
+  {
+   "nivel": "entretenimento",
+   "ordem": 1,
+   "titulo": "Dance Floor",
+   "dificuldade": "Médio",
+   "edicao": "Java e Bedrock",
+   "descricao": "Pista com lâmpadas e blocos coloridos que alternam em ritmo, controlados por um relógio de redstone.",
+   "como_funciona": "O relógio liga e desliga os circuitos em sequência. Cada lâmpada acende a luz por baixo do vidro.",
+   "materiais": [
+    [
+     "Lâmpadas de redstone",
+     "16"
+    ],
+    [
+     "Vidro colorido",
+     "16"
+    ],
+    [
+     "Repetidores",
+     "6"
+    ],
+    [
+     "Pó de redstone",
+     "~40"
+    ],
+    [
+     "Blocos sólidos",
+     "16"
+    ]
+   ],
+   "passos": [
+    "Faça o piso em xadrez com vidro colorido.",
+    "Embaixo de cada vidro, ponha uma lâmpada.",
+    "Monte um relógio de repetidores (laço) com atrasos diferentes.",
+    "Distribua dois ou três circuitos para alternar cores.",
+    "Adicione blocos musicais para o ritmo."
+   ],
+   "mapa": [
+    "LVLVLVLV",
+    "VLVLVLVL",
+    "RRRRRRRR",
+    "KKKK...."
+   ]
+  },
+  {
+   "nivel": "entretenimento",
+   "ordem": 2,
+   "titulo": "Painel de LED",
+   "dificuldade": "Difícil",
+   "edicao": "Java e Bedrock",
+   "descricao": "Painel com lâmpadas de redstone que exibem padrões e animações.",
+   "como_funciona": "Cada lâmpada é um pixel. Ao ligar combinações, você desenha padrões; mover blocos de redstone anima.",
+   "materiais": [
+    [
+     "Lâmpadas de redstone",
+     "25"
+    ],
+    [
+     "Repetidores",
+     "20"
+    ],
+    [
+     "Pó de redstone",
+     "~60"
+    ],
+    [
+     "Pistões (opcional)",
+     "5"
+    ]
+   ],
+   "passos": [
+    "Faça uma grade 5×5 de lâmpadas.",
+    "Ligue cada coluna a uma linha de controle com repetidores.",
+    "Use alavancas para cada linha (padrões manuais) ou um relógio com sequência.",
+    "Para animação, use pistões que movem blocos de redstone."
+   ],
+   "mapa": [
+    "LLLLL",
+    "LLLLL",
+    "LLLLL",
+    "RRRRR",
+    "BBBBB"
+   ]
+  },
+  {
+   "nivel": "entretenimento",
+   "ordem": 3,
+   "titulo": "Máquina de música",
+   "dificuldade": "Médio",
+   "edicao": "Java e Bedrock",
+   "descricao": "Melodias automáticas com blocos musicais, repetidores e um relógio.",
+   "como_funciona": "Cada pulso toca uma nota; os repetidores definem o ritmo; o bloco debaixo muda o timbre.",
+   "materiais": [
+    [
+     "Blocos musicais",
+     "8 a 16"
+    ],
+    [
+     "Repetidores",
+     "8 a 16"
+    ],
+    [
+     "Pó de redstone",
+     "~30"
+    ],
+    [
+     "Blocos de timbre",
+     "madeira, pedra, vidro..."
+    ]
+   ],
+   "passos": [
+    "Alinhe os blocos musicais em fila.",
+    "Coloque um repetidor entre cada par, ajustando o atraso.",
+    "Afine cada bloco clicando nele (cada clique sobe um semitom).",
+    "Troque o bloco abaixo para mudar o instrumento.",
+    "Use um botão para iniciar."
+   ],
+   "mapa": [
+    "NRNRNRNR",
+    "B......."
+   ]
+  },
+  {
+   "nivel": "entretenimento",
+   "ordem": 4,
+   "titulo": "Portas e passagens secretas",
+   "dificuldade": "Médio",
+   "edicao": "Java e Bedrock",
+   "descricao": "Passagens escondidas para construções: estantes que giram, paredes que abrem e piso falso.",
+   "como_funciona": "Ao acionar o botão, os pistões grudentos recolhem os blocos do disfarce.",
+   "materiais": [
+    [
+     "Pistões grudentos",
+     "4 a 8"
+    ],
+    [
+     "Blocos de camuflagem",
+     "conforme"
+    ],
+    [
+     "Botões/alavancas escondidas",
+     "2"
+    ],
+    [
+     "Pó de redstone",
+     "~20"
+    ]
+   ],
+   "passos": [
+    "Escolha o local (estante, quadro, piso).",
+    "Monte pistões grudentos que movem os blocos.",
+    "Esconda o botão em um item de cenário.",
+    "Teste diversas vezes."
+   ],
+   "mapa": [
+    "XXSXX",
+    "XXXXX",
+    "RRRRB"
+   ]
+  },
+  {
+   "nivel": "entretenimento",
+   "ordem": 5,
+   "titulo": "Minigames",
+   "dificuldade": "Médio",
+   "edicao": "Java e Bedrock",
+   "descricao": "Jogos simples: jogo de reflexo, alvo com flechas e roleta de lâmpadas.",
+   "como_funciona": "O botão para o relógio no instante do clique; o bloco-alvo emite sinal conforme a mira.",
+   "materiais": [
+    [
+     "Botões",
+     "4"
+    ],
+    [
+     "Lâmpadas",
+     "8"
+    ],
+    [
+     "Pistões",
+     "2"
+    ],
+    [
+     "Bloco-alvo",
+     "1"
+    ],
+    [
+     "Repetidores",
+     "4"
+    ]
+   ],
+   "passos": [
+    "Escolha o jogo (alvo ou roleta).",
+    "Monte o alvo com bloco-alvo e uma lâmpada de resultado.",
+    "Para a roleta, use um relógio rápido e um botão que o trava.",
+    "Adicione uma pontuação com lâmpadas."
+   ],
+   "mapa": [
+    "LLLLLLLL",
+    "RRRRRRRR",
+    "KKKK.B.."
+   ]
+  },
+  {
+   "nivel": "entretenimento",
+   "ordem": 6,
+   "titulo": "Decorações automatizadas",
+   "dificuldade": "Fácil",
+   "edicao": "Java e Bedrock",
+   "descricao": "Fontes de água, luzes dinâmicas e letreiros animados.",
+   "como_funciona": "O relógio liga e desliga o dispensador, criando um efeito de fonte pulsante.",
+   "materiais": [
+    [
+     "Dispensadores",
+     "2"
+    ],
+    [
+     "Relógio de redstone",
+     "1"
+    ],
+    [
+     "Lâmpadas",
+     "6"
+    ],
+    [
+     "Baldes de água",
+     "2"
+    ]
+   ],
+   "passos": [
+    "Posicione o dispensador com balde de água.",
+    "Ligue-o a um relógio para fazer a água cair em intervalos.",
+    "Adicione lâmpadas conectadas ao mesmo relógio.",
+    "Esconda o circuito."
+   ],
+   "mapa": [
+    "..D..",
+    "..W..",
+    "LLRLL"
+   ]
+  },
+  {
+   "nivel": "entretenimento",
+   "ordem": 7,
+   "titulo": "Criações de redstoneiros",
+   "dificuldade": "Médio",
+   "edicao": "Depende do projeto",
+   "descricao": "A comunidade de Minecraft vai muito além: computadores com redstone, calculadoras, máquinas gigantes, jogos como Pong e Tetris.",
+   "como_funciona": "Ao combinar portas lógicas (AND, OR, NOT), é possível construir memória e calculadoras, a base de computadores reais.",
+   "materiais": [
+    [
+     "Tempo e paciência",
+     "∞"
+    ],
+    [
+     "Pó de redstone",
+     "milhares"
+    ],
+    [
+     "Repetidores/comparadores",
+     "milhares"
+    ]
+   ],
+   "passos": [
+    "Procure vídeos de criadores de redstone no YouTube para se inspirar.",
+    "Estude os projetos que usam portas lógicas para construir somadores.",
+    "Experimente em um mundo criativo.",
+    "Compartilhe suas criações com a comunidade."
+   ],
+   "mapa": [
+    "RKRKRKRK",
+    "RRRRRRRR",
+    "TTTTTTTT"
+   ]
+  }
+ ]
+}

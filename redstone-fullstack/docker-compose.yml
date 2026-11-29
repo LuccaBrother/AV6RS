@@ -1,0 +1,12 @@
+# Sobe apenas o banco PostgreSQL. Backend e frontend rodam localmente (veja README).
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: redstone1
+      POSTGRES_PASSWORD: redstone2
+      POSTGRES_DB: redstone
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+volumes:
+  pgdata:

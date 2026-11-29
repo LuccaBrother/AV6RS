@@ -1,0 +1,141 @@
+{
+ "termos": [
+  {
+   "termo": "Farm",
+   "definicao": "Estrutura que produz recursos de forma automática ou semiautomática."
+  },
+  {
+   "termo": "Drop",
+   "definicao": "Item solto por um mob, bloco ou planta ao ser derrotado ou quebrado."
+  },
+  {
+   "termo": "Mob",
+   "definicao": "Qualquer criatura do jogo: zumbis, vacas, aldeões, endermen."
+  },
+  {
+   "termo": "Spawn",
+   "definicao": "O surgimento de um mob (ou o ponto de nascimento do jogador)."
+  },
+  {
+   "termo": "Chunk",
+   "definicao": "Fatia do mundo de 16×16 blocos de base, em toda a altura. Mobs e redstone só funcionam em chunks carregados."
+  },
+  {
+   "termo": "Loot",
+   "definicao": "Itens obtidos de baús, mobs ou estruturas."
+  },
+  {
+   "termo": "AFK",
+   "definicao": "\"Away From Keyboard\": ficar parado enquanto uma farm trabalha."
+  },
+  {
+   "termo": "Redstone clock",
+   "definicao": "Circuito que liga e desliga sozinho em intervalos regulares (um \"relógio\" de pulsos)."
+  },
+  {
+   "termo": "Tick",
+   "definicao": "Unidade de tempo: 20 ticks de jogo por segundo; 1 redstone tick = 2 ticks de jogo."
+  },
+  {
+   "termo": "Spawner",
+   "definicao": "Bloco gaiola que gera mobs de um tipo específico."
+  },
+  {
+   "termo": "Lag",
+   "definicao": "Queda de desempenho causada por muitas entidades ou circuitos rápidos."
+  },
+  {
+   "termo": "Mob cap",
+   "definicao": "Limite de mobs que podem existir ao mesmo tempo perto do jogador."
+  }
+ ],
+ "componentes": [
+  {
+   "nome": "Redstone Dust (pó)",
+   "funcao": "Fio: transmite o sinal, que perde 1 de força por bloco.",
+   "analogia": "Fio condutor"
+  },
+  {
+   "nome": "Repetidor",
+   "funcao": "Renova o sinal para 15, adiciona atraso de 1 a 4 ticks e só passa sinal em uma direção. Pode travar outro repetidor.",
+   "analogia": "Buffer / diodo / latch"
+  },
+  {
+   "nome": "Comparador",
+   "funcao": "Compara ou subtrai sinais; lê o nível de enchimento de baús, funis e outros contêineres.",
+   "analogia": "Comparador analógico / ADC"
+  },
+  {
+   "nome": "Tocha de Redstone",
+   "funcao": "Fica ligada, mas desliga quando o bloco onde está fixada recebe energia.",
+   "analogia": "Porta NOT (inversor)"
+  },
+  {
+   "nome": "Pistão e pistão grudento",
+   "funcao": "Empurram até 12 blocos; o grudento também puxa de volta.",
+   "analogia": "Atuador mecânico"
+  },
+  {
+   "nome": "Observador",
+   "funcao": "Emite um pulso curto quando o bloco à sua frente muda.",
+   "analogia": "Sensor de borda / detector de mudança"
+  },
+  {
+   "nome": "Alavanca",
+   "funcao": "Liga e desliga permanentemente.",
+   "analogia": "Chave (toggle)"
+  },
+  {
+   "nome": "Botão",
+   "funcao": "Pulso curto (1,5 s na madeira, 1 s na pedra).",
+   "analogia": "Botão momentâneo"
+  },
+  {
+   "nome": "Placa de pressão",
+   "funcao": "Liga enquanto há algo em cima.",
+   "analogia": "Sensor de presença"
+  },
+  {
+   "nome": "Bloco-alvo",
+   "funcao": "Emite sinal (1 a 15) conforme a precisão de uma flecha ou projétil.",
+   "analogia": "Sensor analógico"
+  },
+  {
+   "nome": "Dispensador e ejetor",
+   "funcao": "Dispensador usa o item (água, flecha, balde); ejetor apenas solta o item.",
+   "analogia": "Saída / atuador"
+  },
+  {
+   "nome": "Funil",
+   "funcao": "Move itens entre contêineres; um sinal o trava.",
+   "analogia": "Barramento com trava"
+  },
+  {
+   "nome": "Trilhos ativadores e detectores",
+   "funcao": "Detector emite sinal quando um carrinho passa; ativador afeta o carrinho. (O trilho energizado, \"powered rail\", acelera.)",
+   "analogia": "Sensor + atuador"
+  }
+ ],
+ "portas": [
+  {
+   "nome": "NOT (NÃO)",
+   "descricao": "Inverte o sinal. Uma tocha fixada em um bloco desliga quando o bloco é energizado.",
+   "formula": "A → ¬A"
+  },
+  {
+   "nome": "OR (OU)",
+   "descricao": "Liga se qualquer entrada ligar. Basta unir dois fios de pó na mesma linha.",
+   "formula": "A + B"
+  },
+  {
+   "nome": "AND (E)",
+   "descricao": "Só liga se as duas entradas ligarem. Use duas tochas (uma inversora para cada entrada) ligadas a um fio que alimenta uma terceira tocha.",
+   "formula": "A · B = ¬(¬A + ¬B)"
+  },
+  {
+   "nome": "XOR (OU exclusivo)",
+   "descricao": "Liga se apenas uma entrada ligar. Combine OR com NAND: (A OR B) AND NOT (A AND B). Também é a base de \"interruptor de duas posições\".",
+   "formula": "A ⊕ B"
+  }
+ ]
+}

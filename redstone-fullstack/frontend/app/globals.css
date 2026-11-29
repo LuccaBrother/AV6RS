@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  h1, h2, h3 { @apply font-pixel text-vermelho leading-relaxed; }
+  a { @apply font-bold text-vermelho hover:text-vermelho-2; }
+  code { @apply bg-cinza text-amarelo px-2 py-px rounded; }
+}
+
+@layer components {
+  .container-rs { @apply max-w-[1100px] mx-auto px-4 pt-6 pb-12; }
+  .hero { @apply text-center pt-6 pb-4; }
+  .hero h1 { font-size: clamp(1rem, 3vw, 1.6rem); }
+  .hero p { @apply max-w-[720px] mx-auto mt-2 text-lg; }
+  .panel { @apply bg-branco border-4 border-vermelho rounded-md px-6 py-5 my-5 shadow-bloco; }
+  .panel > h2 { @apply mt-0; font-size: clamp(.85rem, 2vw, 1.1rem); }
+  .panel.warn { @apply bg-[#ffe6b0]; }
+  .centrado > p, .centrado > h2 { @apply text-center; }
+  .btn { @apply font-bold text-sm bg-vermelho text-amarelo border-[3px] border-vermelho-2 px-3.5 py-1.5 rounded-md cursor-pointer transition hover:bg-vermelho-2 hover:-translate-y-0.5; }
+  .btn-alt { @apply bg-amarelo text-vermelho border-vermelho hover:bg-amarelo-2; }
+  .badge { @apply text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-amarelo text-vermelho; }
+  .grade { @apply grid gap-4; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+  .grade article { @apply bg-amarelo border-[3px] border-vermelho rounded-md px-4 py-3; }
+  .grade h3 { @apply text-[.7rem] mt-0 mb-1.5; }
+  .tabela { @apply w-full min-w-[560px] border-collapse; }
+  .tabela th { @apply bg-vermelho text-amarelo text-left; }
+  .tabela th, .tabela td { @apply px-3 py-2 align-top border-b border-bege; }
+  .tabela tbody tr:nth-child(even) { background: #fff8d2; }
+  .input { @apply w-full border-[3px] border-vermelho rounded-md px-3 py-2 bg-branco; }
+  .fun { background: linear-gradient(120deg, #fff2a9, #ffe0a0, #fff2a9); background-size: 300% 300%; animation: bg 12s ease infinite; }
+  .fun .card:nth-child(odd):hover { transform: rotate(-.6deg) scale(1.01); }
+  .fun .card:nth-child(even):hover { transform: rotate(.6deg) scale(1.01); }
+}
+
+@keyframes bg { 50% { background-position: 100% 50%; } }
+@media (prefers-reduced-motion: reduce) {
+  .fun { animation: none; } html { scroll-behavior: auto; } .fun .card:hover { transform: none !important; }
+}

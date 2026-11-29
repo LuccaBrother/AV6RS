@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Introdução | Tutoriais de Redstone no Minecraft</title>
+<link rel="icon" href="assets/icons/redstone.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="index">
+<div id="site-header"></div>
+<main class="container intro" id="conteudo">
+<section class="hero"><h1>Introdução à Redstone</h1><p>Tudo o que você precisa saber antes de construir seu primeiro circuito.</p></section>
+
+<nav class="toc" aria-label="Neste conteúdo"><a href="#o-que-e">O que é</a><a href="#vocabulario">Vocabulário</a><a href="#componentes">Componentes</a><a href="#logica">Lógica</a><a href="#encontrar">Encontrar</a><a href="#usos">Usos</a><a href="#edicoes">Java x Bedrock</a></nav>
+
+<section id="o-que-e" class="panel">
+<h2>O que é Redstone?</h2>
+<p>A <strong>Redstone</strong> é o "sistema elétrico" do Minecraft. O pó de redstone transmite um <strong>sinal</strong> com intensidade de 0 a 15; cada bloco de pó que o sinal atravessa reduz a intensidade em 1, então um fio comum alcança até 15 blocos. Repetidores renovam o sinal para ir mais longe.</p>
+<p>Um circuito tem <strong>entrada</strong> (alavanca, botão, placa de pressão, sensor), <strong>transmissão</strong> (pó, repetidores, comparadores) e <strong>saída</strong> (pistão, lâmpada, porta, dispensador, bloco musical). A unidade de tempo é o <em>redstone tick</em>: 0,1 segundo (2 ticks de jogo).</p>
+<p>Ela é essencial para <strong>automação</strong>: farms que trabalham sozinhas, portas, sistemas de armazenamento, transporte e até computadores dentro do jogo.</p>
+<p><strong>Aplicações práticas:</strong> porta automática, farm de trigo, elevador, classificador de itens, alarme de segurança, letreiro luminoso.</p>
+</section>
+
+<section id="vocabulario" class="panel">
+<h2>Vocabulário do Minecraft</h2>
+<dl class="glossary">
+<dt>Farm</dt><dd>Estrutura que produz recursos de forma automática ou semiautomática.</dd>
+<dt>Drop</dt><dd>Item solto por um mob, bloco ou planta ao ser derrotado ou quebrado.</dd>
+<dt>Mob</dt><dd>Qualquer criatura do jogo: zumbis, vacas, aldeões, endermen.</dd>
+<dt>Spawn</dt><dd>O surgimento de um mob (ou o ponto de nascimento do jogador).</dd>
+<dt>Chunk</dt><dd>Fatia do mundo de 16×16 blocos de base, em toda a altura. Mobs e redstone só funcionam em chunks carregados.</dd>
+<dt>Loot</dt><dd>Itens obtidos de baús, mobs ou estruturas.</dd>
+<dt>AFK</dt><dd>"Away From Keyboard": ficar parado enquanto uma farm trabalha.</dd>
+<dt>Redstone clock</dt><dd>Circuito que liga e desliga sozinho em intervalos regulares (um "relógio" de pulsos).</dd>
+<dt>Tick</dt><dd>Unidade de tempo: 20 ticks de jogo por segundo; 1 redstone tick = 2 ticks de jogo.</dd>
+<dt>Spawner</dt><dd>Bloco gaiola que gera mobs de um tipo específico.</dd>
+<dt>Lag</dt><dd>Queda de desempenho causada por muitas entidades ou circuitos rápidos.</dd>
+<dt>Mob cap</dt><dd>Limite de mobs que podem existir ao mesmo tempo perto do jogador.</dd>
+</dl>
+</section>
+
+<section id="componentes" class="panel">
+<h2>Blocos e componentes de Redstone</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Componente</th><th>Função</th><th>Analogia digital</th></tr></thead>
+<tbody>
+<tr><td>Redstone Dust (pó)</td><td>Fio: transmite o sinal, que perde 1 de força por bloco.</td><td>Fio condutor</td></tr>
+<tr><td>Repetidor</td><td>Renova o sinal para 15, adiciona atraso de 1 a 4 ticks e só passa sinal em uma direção. Pode travar outro repetidor.</td><td>Buffer / diodo / latch</td></tr>
+<tr><td>Comparador</td><td>Compara ou subtrai sinais; lê o nível de enchimento de baús, funis e outros contêineres.</td><td>Comparador analógico / ADC</td></tr>
+<tr><td>Tocha de Redstone</td><td>Fica ligada, mas desliga quando o bloco onde está fixada recebe energia.</td><td>Porta NOT (inversor)</td></tr>
+<tr><td>Pistão e pistão grudento</td><td>Empurram até 12 blocos; o grudento também puxa de volta.</td><td>Atuador mecânico</td></tr>
+<tr><td>Observador</td><td>Emite um pulso curto quando o bloco à sua frente muda.</td><td>Sensor de borda / detector de mudança</td></tr>
+<tr><td>Alavanca</td><td>Liga e desliga permanentemente.</td><td>Chave (toggle)</td></tr>
+<tr><td>Botão</td><td>Pulso curto (1,5 s na madeira, 1 s na pedra).</td><td>Botão momentâneo</td></tr>
+<tr><td>Placa de pressão</td><td>Liga enquanto há algo em cima.</td><td>Sensor de presença</td></tr>
+<tr><td>Bloco-alvo</td><td>Emite sinal (1 a 15) conforme a precisão de uma flecha ou projétil.</td><td>Sensor analógico</td></tr>
+<tr><td>Dispensador e ejetor</td><td>Dispensador usa o item (água, flecha, balde); ejetor apenas solta o item.</td><td>Saída / atuador</td></tr>
+<tr><td>Funil</td><td>Move itens entre contêineres; um sinal o trava.</td><td>Barramento com trava</td></tr>
+<tr><td>Trilhos ativadores e detectores</td><td>Detector emite sinal quando um carrinho passa; ativador afeta o carrinho. (O trilho energizado, "powered rail", acelera.)</td><td>Sensor + atuador</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="logica" class="panel">
+<h2>Conceitos de lógica</h2>
+<p>Qualquer circuito digital pode ser montado com portas lógicas. A Redstone permite o mesmo:</p>
+<div class="logic-grid">
+<article><h3>NOT (NÃO)</h3><p>Inverte o sinal. Uma tocha fixada em um bloco desliga quando o bloco é energizado.</p><code>A → ¬A</code></article>
+<article><h3>OR (OU)</h3><p>Liga se qualquer entrada ligar. Basta unir dois fios de pó na mesma linha.</p><code>A + B</code></article>
+<article><h3>AND (E)</h3><p>Só liga se as duas entradas ligarem. Use duas tochas (uma inversora para cada entrada) ligadas a um fio que alimenta uma terceira tocha.</p><code>A · B = ¬(¬A + ¬B)</code></article>
+<article><h3>XOR (OU exclusivo)</h3><p>Liga se apenas uma entrada ligar. Combine OR com NAND: (A OR B) AND NOT (A AND B). Também é a base de "interruptor de duas posições".</p><code>A ⊕ B</code></article>
+</div>
+</section>
+
+<section id="encontrar" class="panel">
+<h2>Como encontrar Redstone</h2>
+<ul>
+<li><strong>Camadas:</strong> desde a versão 1.18, o minério gera entre Y = -64 e Y = 15, e é mais comum perto de Y = -59 (nas profundezas). Minério de redstone profundo é de "ardósia" (deepslate).</li>
+<li><strong>Ferramenta:</strong> picareta de ferro ou melhor. Cada minério solta 4 a 5 pós; Fortuna aumenta o rendimento; Toque Suave solta o bloco inteiro.</li>
+<li><strong>Outras fontes:</strong> bruxas (drop), troca com aldeões clérigos, baús de estruturas (minas abandonadas, templos, etc.). 9 pós formam um bloco de redstone, e vice-versa.</li>
+</ul>
+</section>
+
+<section id="usos" class="panel">
+<h2>Usos alternativos</h2>
+<div class="logic-grid">
+<article><h3>Decorações</h3><p>Fontes, letreiros animados, lareiras falsas.</p></article>
+<article><h3>Iluminação</h3><p>Lâmpadas de redstone controladas por sensores de luz.</p></article>
+<article><h3>Segurança</h3><p>Fios-armadilha, alarmes, portas camufladas e cofres.</p></article>
+<article><h3>Elevadores</h3><p>Pistões, água ou colunas de bolhas.</p></article>
+<article><h3>Portas automáticas</h3><p>Placas de pressão, pistões e sensores.</p></article>
+<article><h3>Minigames</h3><p>Corridas, alvos, labirintos e jogos de reflexo.</p></article>
+</div>
+</section>
+
+<section id="edicoes" class="panel warn">
+<h2>Java x Bedrock</h2>
+<p>As mecânicas de Redstone <strong>não são idênticas</strong>. Principais diferenças:</p>
+<ul>
+<li><strong>Quasi-conectividade:</strong> existe na Java (pistões e dispensadores reagem a energia no bloco acima); não existe na Bedrock.</li>
+<li><strong>Ordem de atualização:</strong> na Java é previsível, na Bedrock é aleatória; circuitos que dependem de tempo exato podem falhar.</li>
+<li><strong>Farms de mobs e de aldeões:</strong> regras de spawn e de comportamento diferem; muitos designs funcionam em apenas uma edição.</li>
+</ul>
+<p>Cada tutorial do site indica a edição compatível. Se não houver indicação, <em>teste no seu mundo</em> antes de investir recursos.</p>
+</section>
+</main>
+<div id="site-footer"></div>
+<script src="js/script.js"></script>
+</body>
+</html>

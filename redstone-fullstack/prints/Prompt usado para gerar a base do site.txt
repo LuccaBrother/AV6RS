@@ -1,0 +1,293 @@
+Desenvolvimento do site "Tutoriais de Redstone no Minecraft"
+
+Quero que você desenvolva um site completo, moderno, intuitivo e responsivo com o tema "Tutoriais de Redstone no Minecraft". O objetivo do site é ensinar jogadores de Minecraft a compreender, construir e utilizar sistemas de Redstone, desde mecanismos simples até projetos avançados e sistemas de entretenimento.
+
+O site deverá funcionar como uma plataforma de aprendizado, organizada por níveis de dificuldade, com tutoriais explicativos, imagens ilustrativas e instruções passo a passo.
+
+ 1. Identidade visual e cores
+
+O design deverá remeter à estética do Minecraft, especialmente aos blocos, mecanismos e à Redstone.
+
+Utilize as seguintes cores como identidade visual:
+
+- Cor principal — Amarelo-claro: `#fff2a9` (RGB: 255, 242, 169).
+- Cor secundária — Vermelho-escuro: `#aa0f01` (RGB: 170, 15, 1).
+
+Orientações de design:
+
+- Utilize o amarelo como cor predominante nos fundos e elementos de destaque.
+- Utilize o vermelho para botões, títulos secundários, links, detalhes e elementos interativos.
+- Utilize tons neutros, como branco, bege e cinza-escuro, para melhorar a leitura.
+- A aparência deve ser organizada, agradável e temática, sem exagerar na quantidade de elementos.
+- Utilize fontes legíveis e que combinem com a estética do Minecraft.
+- Adicione efeitos suaves de hover nos botões e links.
+- O site deve se adaptar a computadores, tablets e celulares.
+
+ 2. Cabeçalho e navegação
+
+Crie um cabeçalho que contenha o título principal:
+
+Tutoriais de Redstone no Minecraft
+
+O cabeçalho deverá possuir um menu de navegação com cinco abas:
+
+1. Introdução
+2. Básico
+3. Intermediário
+4. Avançado
+5. Entretenimento
+
+Cada aba deverá direcionar para uma página HTML independente.
+
+O menu deverá permanecer visualmente consistente em todas as páginas, permitindo que o usuário navegue facilmente entre os conteúdos.
+
+Destaque visualmente a página que estiver sendo acessada.
+
+ 3. Conteúdo das páginas
+
+PÁGINA 1 — Introdução (index.html)
+
+Esta será a página inicial do site.
+
+Apresente textos centralizados, com uma introdução didática sobre o funcionamento da Redstone no Minecraft.
+
+O conteúdo deverá abordar:
+
+O que é Redstone?
+
+- Explicação sobre o que é a Redstone.
+- Como ela funciona dentro do Minecraft.
+- Sua importância para a automação e criação de mecanismos.
+- Exemplos de aplicações práticas.
+
+Vocabulário do Minecraft:
+Explique termos frequentemente utilizados pela comunidade:
+
+- Farm.
+- Drop.
+- Mob.
+- Spawn.
+- Chunk.
+- Loot.
+- AFK.
+- Redstone clock.
+- Outros termos relevantes.
+
+Blocos e componentes de Redstone:
+
+Apresente os principais componentes e explique suas funções, fazendo comparações com conceitos de portas lógicas e circuitos digitais quando aplicável.
+
+Inclua:
+
+- Redstone Dust.
+- Repetidor.
+- Comparador.
+- Tocha de Redstone.
+- Pistão e pistão grudento.
+- Observador.
+- Alavanca.
+- Botão.
+- Placa de pressão.
+- Bloco-alvo.
+- Dispensador e ejetor.
+- Funil.
+- Trilhos ativadores e detectores.
+
+Explique também conceitos de lógica:
+
+- AND (E).
+- OR (OU).
+- NOT (NÃO).
+- XOR (OU exclusivo).
+
+Deixe claro como esses conceitos podem ser aplicados em circuitos de Redstone.
+
+Como encontrar Redstone no mundo:
+
+- Em quais camadas é possível encontrar minério de Redstone.
+- Como minerá-lo.
+- Quais ferramentas são necessárias.
+- Como obter Redstone por outros meios.
+
+Usos alternativos:
+Apresente usos da Redstone além dos mecanismos tradicionais, como:
+
+- Decorações.
+- Iluminação.
+- Sistemas de segurança.
+- Elevadores.
+- Portas automáticas.
+- Minigames.
+
+PÁGINA 2 — Básico (basico.html)
+
+Esta página deverá apresentar tutoriais destinados a jogadores iniciantes.
+
+O foco será ensinar mecanismos simples que melhorem a qualidade de vida e facilitem a sobrevivência no início do jogo.
+
+Inclua tutoriais como:
+
+1. Farm de alimentos semiautomática: uma farm comunitária de trigo, cenoura ou batata, com sistema de coleta utilizando aldeões e funis.
+2. Porta automática 2x2: mecanismo de abertura e fechamento utilizando pistões.
+3. Iluminação automática: sistema de iluminação utilizando sensores de luz solar.
+4. Sistema de coleta com funis: armazenamento automático de itens em baús.
+5. Porta secreta simples: mecanismo básico para esconder entradas.
+6. Elevador de bolhas: sistema de transporte vertical utilizando água e areia das almas.
+
+Cada tutorial deverá conter:
+
+- Nome do mecanismo.
+- Nível de dificuldade.
+- Materiais necessários.
+- Quantidade aproximada de cada material.
+- Instruções de construção passo a passo.
+- Explicação de como funciona.
+- Imagens ilustrativas ou diagramas da construção.
+
+PÁGINA 3 — Intermediário (intermediario.html)
+
+Esta página deverá ensinar sistemas importantes para o desenvolvimento e manutenção de um mundo de Minecraft.
+
+O foco será em mecanismos mais elaborados, automação e transporte.
+
+Inclua:
+
+1. Farm de ferro: explicação sobre funcionamento, aldeões, zumbis quando aplicável e geração de golens de ferro.
+2. Sistema ferroviário: utilização de trilhos comuns, elétricos, detectores e ativadores para criar linhas de transporte.
+3. Armazenamento automático: sistema de separação e organização de itens utilizando comparadores e funis.
+4. Farm automática de cana-de-açúcar: utilização de observadores e pistões.
+5. Farm de bambu: sistema automático de crescimento, quebra e coleta.
+6. Sistema de classificação de itens: organização automática dos drops em diferentes baús.
+
+Cada tutorial deverá apresentar os materiais, etapas de construção, funcionamento e imagens explicativas.
+
+PÁGINA 4 — Avançado (avancado.html)
+
+Esta página será destinada aos jogadores que já possuem conhecimento sobre Redstone e desejam otimizar seus mundos.
+
+Apresente mecanismos complexos, farms de alto rendimento e sistemas de transporte.
+
+Inclua:
+
+1. Farm de mobs: geração e coleta automática de monstros para obtenção de experiência e drops.
+2. Gerador de monstros otimizado: explicação de como utilizar spawners e mecanismos de coleta.
+3. Farm de ouro no Nether: sistema de geração e coleta de ouro.
+4. Farm de Enderman no End: mecanismo para obtenção de experiência e pérolas do End.
+5. Sistemas avançados de transporte: elevadores de itens, sistemas de água, gelo e mecanismos automatizados.
+6. Farm de recursos em outras dimensões: exemplos de automações no Nether e no End.
+7. Sistemas de armazenamento em grande escala: classificação automática e armazenamento de grandes quantidades de itens.
+
+Explique os mecanismos com maior profundidade, apresentando os conceitos de Redstone envolvidos.
+
+ PÁGINA 5 — Entretenimento (entretenimento.html)
+
+Esta página terá como objetivo mostrar que a Redstone também pode ser utilizada para diversão, criatividade e decoração.
+
+Inclua tutoriais como:
+
+1. Dance Floor: pista de dança com iluminação colorida e alternância automática de luzes.
+2. Painel de LED: painel luminoso com padrões e animações utilizando Redstone.
+3. Máquina de música: mecanismo que utiliza blocos musicais para criar melodias.
+4. Portas e passagens secretas: mecanismos escondidos para construções decorativas.
+5. Minigames: criação de jogos simples utilizando botões, pistões e circuitos.
+6. Decorações automatizadas: fontes, iluminação dinâmica, letreiros e mecanismos decorativos.
+7. Criações de redstoneiros: apresentar exemplos de projetos criativos e construções impressionantes da comunidade.
+
+Essa página deverá possuir uma aparência um pouco mais descontraída e visual, valorizando imagens e demonstrações dos mecanismos.
+
+ 4. Organização dos tutoriais
+
+Todas as páginas de tutoriais deverão seguir um padrão visual.
+
+Cada tutorial deverá ser apresentado em um card ou seção organizada, contendo:
+
+- Título do projeto.
+- Imagem ilustrativa.
+- Dificuldade (Fácil, Médio ou Difícil).
+- Breve descrição.
+- Materiais necessários.
+- Tutorial passo a passo.
+- Explicação do funcionamento.
+
+Quando possível, utilize diagramas, imagens de construções no Minecraft e esquemas de circuitos.
+
+Não utilize imagens aleatórias que não correspondam ao mecanismo explicado.
+
+ 5. Estrutura dos arquivos
+
+Quero que o projeto seja desenvolvido utilizando exclusivamente HTML, CSS e JavaScript puro, sem frameworks como React, Vue ou Angular.
+
+Organize os arquivos da seguinte maneira:
+
+```text
+tutoriais-redstone/
+│
+├── index.html
+├── basico.html
+├── intermediario.html
+├── avancado.html
+├── entretenimento.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+└── assets/
+    ├── images/
+    └── icons/
+```
+
+Regras importantes:
+
+- Cada aba deverá possuir seu próprio arquivo HTML.
+- Todas as páginas deverão utilizar o mesmo arquivo CSS.
+- Todas as páginas deverão utilizar o mesmo arquivo JavaScript.
+- O cabeçalho e o menu de navegação deverão manter o mesmo padrão em todas as páginas.
+- Os links de navegação deverão funcionar corretamente.
+- Não coloque todo o conteúdo em um único HTML.
+- Evite repetir código desnecessariamente.
+
+ 6. Funcionalidades com JavaScript
+
+Implemente funcionalidades que melhorem a experiência do usuário:
+
+- Menu de navegação interativo.
+- Destaque da aba atual.
+- Botão para voltar ao topo.
+- Animações suaves de rolagem.
+- Possibilidade de expandir e recolher os passos dos tutoriais.
+- Botões para mostrar e esconder listas de materiais.
+- Menu responsivo para dispositivos móveis.
+
+O JavaScript deverá ser organizado e separado do HTML.
+
+ 7. Requisitos de qualidade
+
+O resultado final deverá atender aos seguintes requisitos:
+
+1. Site completamente funcional.
+2. Todas as cinco páginas HTML conectadas.
+3. Identidade visual consistente.
+4. Layout responsivo.
+5. Código organizado e comentado quando necessário.
+6. Boa legibilidade dos textos.
+7. Tutoriais didáticos e organizados.
+8. Imagens e diagramas relacionados aos mecanismos apresentados.
+9. Navegação intuitiva.
+10. Compatibilidade com navegadores modernos.
+
+Atenção à versão do Minecraft: sempre que um tutorial depender de mecânicas específicas, indique se ele funciona na edição Java ou Bedrock. Quando houver diferenças importantes entre as edições, explique-as. Não apresente mecanismos incompatíveis como se funcionassem igualmente nas duas versões.
+
+ 8. Resultado esperado
+
+Desenvolva o projeto completo, criando todos os arquivos HTML, CSS e JavaScript necessários.
+
+Não quero apenas um exemplo de layout ou uma demonstração inicial. Quero um site com todas as cinco páginas estruturadas, conteúdo inicial preenchido e navegação funcional.
+
+Priorize uma aparência profissional, temática e agradável, como se fosse um portal especializado em ensinar Redstone para a comunidade de Minecraft.
+
+Ao finalizar, apresente a estrutura de pastas e explique como executar o site localmente utilizando o navegador ou a extensão Live Server do Visual Studio Code.
+
+Pode usar todas as bibliotecas que precisar, mas crie um README contendo cada uma das bibliotecas.
